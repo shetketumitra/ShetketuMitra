@@ -4,6 +4,7 @@ Data Analytics & AI Enthusiast | SQL | Python | Lifelong Learner
 
 ## Credly Certifications & Skill Badges
 <!--START_SECTION:badges-->
+[![Basic Proficiency in KNIME Analytics Platform](https://images.credly.com/size/80x80/images/ba8f2415-703b-4d41-a850-5aecbabd5cf4/L1_Large.png)](https://www.credly.com/badges/e57b60c9-6ba8-4045-819b-ffed6b7f1681)
 [![Alteryx Designer Core Certification](https://images.credly.com/size/80x80/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png)](https://www.credly.com/badges/50763dc5-3454-4295-b07a-4f5aef37d909)
 [![Create and Manage Cloud Spanner Instances Skill Badge](https://images.credly.com/size/80x80/images/517b0725-e59c-47ec-8a3b-8025a67dc480/image.png)](https://www.credly.com/badges/b108a76b-3d49-4860-88f6-3bd6a2cc8fbe)
 [![Build a Smart Cloud Application with Vibe Coding and MCP](https://images.credly.com/size/80x80/images/86b07cc4-b6cc-43d8-855c-a945d2642111/blob)](https://www.credly.com/badges/d6b6f182-36fd-4c83-b7d4-3c09cd9e6db8)
@@ -23,5 +24,4 @@ Data Analytics & AI Enthusiast | SQL | Python | Lifelong Learner
 [![Create and Manage Cloud SQL for PostgreSQL Instances Skill Badge](https://images.credly.com/size/80x80/images/597dbb03-e744-4abd-b005-74a4675eaab9/image.png)](https://www.credly.com/badges/3b35942a-96fe-4465-9887-78cb251d7a36)
 [![Create a Secure Data Lake on Cloud Storage Skill Badge](https://images.credly.com/size/80x80/images/64335247-e0fc-4afc-ae27-e4cdd0d0590d/image.png)](https://www.credly.com/badges/8b7388ab-0725-4b7f-ba41-2cf221f910ef)
 [![Deploy and Secure Serverless APIs with API Gateway](https://images.credly.com/size/80x80/images/bb5df9eb-54d0-4671-bed3-efb034c0682d/blob)](https://www.credly.com/badges/b371ccf0-00ce-4583-a58c-6a263b42ce17)
-[![Develop AI-Powered Prototypes in Google AI Studio](https://images.credly.com/size/80x80/images/0dc89ffa-b235-4298-93f9-e152b06a5166/blob)](https://www.credly.com/badges/4649f1d5-ac83-42f4-9803-30f41c14018a)
 <!--END_SECTION:badges-->
