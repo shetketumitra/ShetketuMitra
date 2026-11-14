@@ -4,6 +4,8 @@ Data Analytics & AI Enthusiast | SQL | Python | Lifelong Learner
 
 ## Credly Certifications & Skill Badges
 <!--START_SECTION:badges-->
+[![AWS Knowledge: Business Intelligence - Training Badge](https://images.credly.com/size/80x80/images/6ac6a8e7-6458-4413-a2fd-8dee7f865604/blob)](https://www.credly.com/badges/8254ae09-940b-4771-a61b-4d413ea23249)
+[![AWS Knowledge: Cloud Essentials - Training Badge](https://images.credly.com/size/80x80/images/7cf036b0-c609-4378-a7be-9969e1dea7ab/blob)](https://www.credly.com/badges/2433bd5b-328f-4c92-a058-b5c2da3cb3a4)
 [![Create a Streaming Data Lake on Cloud Storage Skill Badge](https://images.credly.com/size/80x80/images/2e7a4b7e-981f-49c6-96de-fb11485bfbe8/image.png)](https://www.credly.com/badges/b8598b38-b0a0-47e0-8e57-d07e6b487129)
 [![Basic Proficiency in KNIME Analytics Platform](https://images.credly.com/size/80x80/images/ba8f2415-703b-4d41-a850-5aecbabd5cf4/L1_Large.png)](https://www.credly.com/badges/e57b60c9-6ba8-4045-819b-ffed6b7f1681)
 [![Alteryx Designer Core Certification](https://images.credly.com/size/80x80/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png)](https://www.credly.com/badges/50763dc5-3454-4295-b07a-4f5aef37d909)
@@ -22,6 +24,4 @@ Data Analytics & AI Enthusiast | SQL | Python | Lifelong Learner
 [![Perform Predictive Data Analysis in BigQuery Skill Badge](https://images.credly.com/size/80x80/images/d41246ef-1f8e-4b3a-b93d-034e7c66e309/image.png)](https://www.credly.com/badges/df4df192-a6bd-45fb-a328-d346e6acbb56)
 [![Protect Cloud Traffic with BeyondCorp Enterprise (BCE) Security Skill Badge](https://images.credly.com/size/80x80/images/70116ac6-9bf9-4600-b8db-7d0147fb5da8/image.png)](https://www.credly.com/badges/69660eaa-3d48-42f7-80b7-cb8b8157469d)
 [![Analyze and Visualize Looker Data Skill Badge](https://images.credly.com/size/80x80/images/17bffe41-23fb-4004-a5c3-ea46b6c6ed76/image.png)](https://www.credly.com/badges/82756b36-c418-474b-8216-35d47bb094ea)
-[![Create and Manage Cloud SQL for PostgreSQL Instances Skill Badge](https://images.credly.com/size/80x80/images/597dbb03-e744-4abd-b005-74a4675eaab9/image.png)](https://www.credly.com/badges/3b35942a-96fe-4465-9887-78cb251d7a36)
-[![Create a Secure Data Lake on Cloud Storage Skill Badge](https://images.credly.com/size/80x80/images/64335247-e0fc-4afc-ae27-e4cdd0d0590d/image.png)](https://www.credly.com/badges/8b7388ab-0725-4b7f-ba41-2cf221f910ef)
 <!--END_SECTION:badges-->
