@@ -4,6 +4,7 @@ Data Analytics & AI Enthusiast | SQL | Python | Lifelong Learner
 
 ## Credly Certifications & Skill Badges
 <!--START_SECTION:badges-->
+[![Google Cloud Data Analytics Certificate](https://images.credly.com/size/80x80/images/f53c1eb6-d93d-4b9e-ae34-922046f6b15c/image.png)](https://www.credly.com/badges/b5fa95e9-f7fd-4fe0-9449-2240d5499f07)
 [![AWS Knowledge: Business Intelligence - Training Badge](https://images.credly.com/size/80x80/images/6ac6a8e7-6458-4413-a2fd-8dee7f865604/blob)](https://www.credly.com/badges/8254ae09-940b-4771-a61b-4d413ea23249)
 [![AWS Knowledge: Cloud Essentials - Training Badge](https://images.credly.com/size/80x80/images/7cf036b0-c609-4378-a7be-9969e1dea7ab/blob)](https://www.credly.com/badges/2433bd5b-328f-4c92-a058-b5c2da3cb3a4)
 [![Create a Streaming Data Lake on Cloud Storage Skill Badge](https://images.credly.com/size/80x80/images/2e7a4b7e-981f-49c6-96de-fb11485bfbe8/image.png)](https://www.credly.com/badges/b8598b38-b0a0-47e0-8e57-d07e6b487129)
@@ -23,5 +24,4 @@ Data Analytics & AI Enthusiast | SQL | Python | Lifelong Learner
 [![Implement Multimodal Vector Search with BigQuery](https://images.credly.com/size/80x80/images/6d858d84-6987-48c8-9608-f5abb9b74492/blob)](https://www.credly.com/badges/d00e997b-822b-49a7-b46e-ddf079ef95ad)
 [![Perform Predictive Data Analysis in BigQuery Skill Badge](https://images.credly.com/size/80x80/images/d41246ef-1f8e-4b3a-b93d-034e7c66e309/image.png)](https://www.credly.com/badges/df4df192-a6bd-45fb-a328-d346e6acbb56)
 [![Protect Cloud Traffic with BeyondCorp Enterprise (BCE) Security Skill Badge](https://images.credly.com/size/80x80/images/70116ac6-9bf9-4600-b8db-7d0147fb5da8/image.png)](https://www.credly.com/badges/69660eaa-3d48-42f7-80b7-cb8b8157469d)
-[![Analyze and Visualize Looker Data Skill Badge](https://images.credly.com/size/80x80/images/17bffe41-23fb-4004-a5c3-ea46b6c6ed76/image.png)](https://www.credly.com/badges/82756b36-c418-474b-8216-35d47bb094ea)
 <!--END_SECTION:badges-->
